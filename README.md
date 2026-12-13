@@ -15,4 +15,10 @@ Paydar Tajhiz Peyman | Industrial Equipment Design, Engineering and Manufacturin
 
 - [Tractor Attachments](https://github.com/peymanjalalizadeh-creator/tractor-attachments)
 
-- [Paydar Tajhiz Peyman](https://github.com/peymanjalalizadeh-creator/paydar-tajhiz-peyman)
+
+- [engineering-documentation](https://github.com/peymanjalalizadeh-creator/engineering-documentation)
+
+- [snow-removal-equipment](https://github.com/peymanjalalizadeh-creator/snow-removal-equipment)
+
+- [industrial-sweepers](https://github.com/peymanjalalizadeh-creator/industrial-sweepers)
+
